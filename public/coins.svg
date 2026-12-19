@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 210">
+<defs>
+<linearGradient id="edge"><stop stop-color="#f6a342"/><stop offset=".18" stop-color="#ffdc72"/><stop offset=".52" stop-color="#f8a42e"/><stop offset=".8" stop-color="#e27b21"/><stop offset="1" stop-color="#ffba52"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#fff5aa"/><stop offset="1" stop-color="#ffb632"/></linearGradient>
+<g id="coin"><path d="M0 0v12a53 19 0 0 0 106 0V0" fill="url(#edge)" stroke="#d87a29"/><ellipse cx="53" rx="53" ry="19" fill="url(#gold)" stroke="#fff1a0" stroke-width="2"/><ellipse cx="53" rx="42" ry="14" fill="#ffbe47" stroke="#f8a138"/></g>
+<path id="star" d="M0 -14Q1 -1 11 0Q1 1 0 14Q-1 1 -11 0Q-1 -1 0 -14" fill="#fff"/>
+</defs>
+<ellipse cx="139" cy="176" rx="101" ry="20" fill="#3424ac" opacity=".42"/>
+<g transform="translate(95 145) rotate(7)"><use href="#coin"/><use href="#coin" y="-14"/><use href="#coin" y="-28"/><use href="#coin" y="-42"/><use href="#coin" y="-56"/><use href="#coin" y="-70"/><use href="#coin" y="-84"/><use href="#coin" y="-98"/></g>
+<g transform="translate(78 130) rotate(-23)"><ellipse cx="10" rx="48" ry="55" fill="url(#edge)"/><ellipse rx="48" ry="55" fill="url(#gold)" stroke="#fff7b2" stroke-width="3"/><ellipse rx="38" ry="44" fill="#ffbf42" stroke="#ee9c2a" stroke-width="3"/><path d="M0 -30L8 -10L27 -7L13 8L17 29L0 19L-17 29L-13 8L-27 -7L-8 -10Z" fill="#e99729"/><path d="M0 -34L8 -14L27 -11L13 4L17 25L0 15L-17 25L-13 4L-27 -11L-8 -14Z" fill="#fff3a1"/></g>
+<use href="#star" x="59" y="44"/><use href="#star" x="221" y="113"/><use href="#star" transform="translate(21 87) scale(.6)"/></svg>
