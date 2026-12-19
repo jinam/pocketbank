@@ -4,15 +4,24 @@
 
 ## Místní ukázka
 
-Potřebujete Node.js 22.20+, npm a PostgreSQL s lokálním socketem v /tmp a přístupem pro aktuálního uživatele.
+Potřebujete Node.js 22.20+, npm a běžící PostgreSQL s lokálním socketem v `/tmp` a přístupem pro aktuálního uživatele. Proměnnou `DATABASE_URL` nechte nenastavenou.
+
+Před prvním spuštěním v kořenové složce projektu nainstalujte závislosti a vytvořte ukázkovou databázi, pokud ještě neexistuje.
 
 ```sh
 npm ci
-createdb pocketbank_demo # jen před prvním spuštěním
+createdb pocketbank_demo
+```
+
+Při každém spuštění použijte v kořenové složce projektu tento příkaz.
+
+```sh
 npm run dev
 ```
 
-Otevřete http://127.0.0.1:5173 a stiskněte Rodič nebo Dítě. Účty rodic, eliska a matej mají v ukázce heslo pocket-demo. Změny v ukázce se ukládají do pocketbank_demo. Používejte pouze fiktivní údaje. Vývojový server má běžet jen na vašem počítači, bez proměnné DATABASE_URL.
+V prohlížeči otevřete [PocketBank](http://127.0.0.1:5173) a zvolte **Rodič** nebo **Dítě**. Server zastavíte v terminálu klávesami `Ctrl+C`.
+
+Účty rodic, eliska a matej mají v ukázce heslo pocket-demo. Změny v ukázce se ukládají do pocketbank_demo. Používejte pouze fiktivní údaje. Vývojový server má běžet jen na vašem počítači.
 
 ## Pravidla
 
@@ -51,7 +60,3 @@ npm run build
 ```
 
 Bez TEST_DATABASE_URL se spustí pouze výpočty. Integrační test vyžaduje oprávnění vytvořit vlastní dočasné schéma, které po testu odstraní. Používejte vývojovou databázi. Produkční statické soubory vzniknou ve složce dist. Samotné statické soubory vyžadují ještě serverové funkce a databázi.
-
-### Spuštění na tomto Macu
-
-Dvojklik na PocketBank.command otevře místní ukázku ve výchozím prohlížeči. Pokud server neběží, spustí se přes launchctl pro aktuální přihlášení do macOS. K zastavení použijte `launchctl remove local.pocketbank.demo`. Před samostatným spuštěním přes npm run dev tuto službu zastavte.
